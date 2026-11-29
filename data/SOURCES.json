@@ -1,0 +1,50 @@
+{
+  "sources": [
+    {
+      "repository": "hemanth/awesome-pwa",
+      "path": "README.md",
+      "blob": "1615ad0d4c4928002eeeb360d9c93843f11f0cf1",
+      "count": 280
+    },
+    {
+      "repository": "Carlos487/awesome-wpf",
+      "path": "README.md",
+      "blob": "57af8e2d1a89b49d39afd951dd89cdee74c8eb95",
+      "count": 104
+    },
+    {
+      "repository": "goabstract/Awesome-Design-Tools",
+      "path": "README.md",
+      "blob": "f6c4d1aefd298ff579a0b80258933e2e6e5955a4",
+      "count": 592
+    },
+    {
+      "repository": "0pandadev/awesome-windows",
+      "path": "README.md",
+      "blob": "77a88a0272fe4b518e76304673d0f5e1c7fdb9a2",
+      "count": 205
+    },
+    {
+      "repository": "sindresorhus/awesome",
+      "path": "readme.md",
+      "blob": "0acaa99d5f45582ecf70f987213f59ae1855226f",
+      "count": 359
+    }
+  ],
+  "manual": [
+    "https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps",
+    "https://github.com/lepoco/wpfui",
+    "https://krita.org/",
+    "https://inkscape.org/",
+    "https://www.blender.org/",
+    "https://github.com/FreeCAD/FreeCAD",
+    "https://github.com/aewallin/opencamlib",
+    "https://github.com/LinuxCNC/linuxcnc",
+    "https://learn.microsoft.com/en-us/sysinternals/downloads/procmon",
+    "https://www.virustotal.com/",
+    "https://learn.microsoft.com/",
+    "https://github.com/lucide-icons/lucide",
+    "https://github.com/microsoft/PowerToys"
+  ],
+  "notes": "Individual URLs not checked. Imported descriptions identify source sections."
+}
