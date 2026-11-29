@@ -3578,14 +3578,24 @@
   {
     "name": "The complete WPF tutorial",
     "url": "https://www.wpf-tutorial.com/",
-    "description": "Ресурс раздела «Основы» из открытой подборки Carlos487/awesome-wpf.",
+    "description": "Пошаговое руководство по WPF с примерами XAML и C#. Разбирает привязку данных, команды, шаблоны элементов и работу со списками.",
     "category": "wpf",
     "tags": [
-      "Основы",
-      "Подборка"
+      "обучение",
+      "XAML",
+      "привязка данных"
     ],
     "subcategory": "Основы",
-    "catalogSource": "https://github.com/Carlos487/awesome-wpf"
+    "catalogSource": "https://github.com/Carlos487/awesome-wpf",
+    "source": "https://wpf-tutorial.com/",
+    "checkedAt": "2026-11-29",
+    "linkCheck": {
+      "status": "reachable",
+      "sourceUrl": "https://wpf-tutorial.com/",
+      "checkedAt": "2026-11-29",
+      "method": "primary_source_review"
+    },
+    "officialUrl": "https://wpf-tutorial.com/"
   },
   {
     "name": "Actipro WPF Controls",
@@ -3686,15 +3696,24 @@
   {
     "name": "Extended WPF Toolkit",
     "url": "https://github.com/xceedsoftware/wpftoolkit",
-    "description": "Ресурс раздела «Наборы компонентов» из открытой подборки Carlos487/awesome-wpf.",
+    "description": "Набор компонентов для WPF: редактор свойств, выбор даты и цвета, числовой ввод. Условия актуальной Community License ограничивают бесплатное использование некоммерческими проектами.",
     "category": "wpf",
     "tags": [
-      "Наборы компонентов",
-      "Подборка",
-      "GitHub"
+      "элементы управления",
+      "редактор свойств",
+      "XAML"
     ],
     "subcategory": "Наборы компонентов",
-    "catalogSource": "https://github.com/Carlos487/awesome-wpf"
+    "catalogSource": "https://github.com/Carlos487/awesome-wpf",
+    "source": "https://github.com/xceedsoftware/wpftoolkit",
+    "checkedAt": "2026-11-29",
+    "linkCheck": {
+      "status": "reachable",
+      "sourceUrl": "https://github.com/xceedsoftware/wpftoolkit",
+      "checkedAt": "2026-11-29",
+      "method": "primary_source_review"
+    },
+    "license": "Xceed Community License"
   },
   {
     "name": "HandyControl",
@@ -4343,14 +4362,24 @@
   {
     "name": "OxyPlot",
     "url": "https://oxyplot.github.io/",
-    "description": "Ресурс раздела «Отдельные компоненты» из открытой подборки Carlos487/awesome-wpf.",
+    "description": "Библиотека графиков для .NET. В WPF элемент PlotView отображает модель PlotModel с осями и рядами данных. Подходит для графиков измерений, статистики и телеметрии.",
     "category": "wpf",
     "tags": [
-      "Отдельные компоненты",
-      "Подборка"
+      "графики",
+      "телеметрия",
+      "визуализация"
     ],
     "subcategory": "Отдельные компоненты",
-    "catalogSource": "https://github.com/Carlos487/awesome-wpf"
+    "catalogSource": "https://github.com/Carlos487/awesome-wpf",
+    "source": "https://oxyplot.readthedocs.io/en/latest/getting-started/hello-wpf.html",
+    "checkedAt": "2026-11-29",
+    "linkCheck": {
+      "status": "reachable",
+      "sourceUrl": "https://oxyplot.readthedocs.io/en/latest/getting-started/hello-wpf.html",
+      "checkedAt": "2026-11-29",
+      "method": "primary_source_review"
+    },
+    "license": "MIT"
   },
   {
     "name": "PropertyTools",
@@ -12267,16 +12296,26 @@
     ]
   },
   {
-    "name": "FreeCAD",
+    "name": "FreeCAD — официальные выпуски",
     "url": "https://www.freecadweb.org/",
-    "description": "Ресурс раздела «3D-моделирование» из открытой подборки goabstract/Awesome-Design-Tools.",
+    "description": "Страница выпусков FreeCAD с заметками об изменениях и установочными файлами для разных операционных систем. Прежний адрес больше не относится к проекту; кнопка ведёт на выпуски команды FreeCAD.",
     "category": "design",
     "tags": [
-      "3D-моделирование",
-      "Подборка"
+      "CAD",
+      "параметрическое моделирование",
+      "установщики"
     ],
     "subcategory": "3D-моделирование",
-    "catalogSource": "https://github.com/goabstract/Awesome-Design-Tools"
+    "catalogSource": "https://github.com/goabstract/Awesome-Design-Tools",
+    "source": "https://github.com/FreeCAD/FreeCAD/releases/latest",
+    "checkedAt": "2026-11-29",
+    "linkCheck": {
+      "status": "reachable",
+      "sourceUrl": "https://github.com/FreeCAD/FreeCAD/releases/latest",
+      "checkedAt": "2026-11-29",
+      "method": "primary_source_review"
+    },
+    "officialUrl": "https://github.com/FreeCAD/FreeCAD/releases/latest"
   },
   {
     "name": "MatterControl",
