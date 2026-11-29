@@ -21744,5 +21744,145 @@
       "checkedAt": "2026-11-29",
       "method": "official_page_review"
     }
+  },
+  {
+    "name": "Pro Git на русском",
+    "url": "https://git-scm.com/book/ru/v2",
+    "category": "docs",
+    "subcategory": "Контроль версий",
+    "description": "Русский перевод книги о Git: история, ветвление, удалённые репозитории, серверы и внутреннее устройство. Подходит и для первого знакомства, и как справочник по рабочим процессам.",
+    "tags": [
+      "книга",
+      "русский язык",
+      "контроль версий"
+    ],
+    "source": "https://git-scm.com/book/ru/v2",
+    "checkedAt": "2026-11-29",
+    "linkCheck": {
+      "status": "reachable",
+      "sourceUrl": "https://git-scm.com/book/ru/v2",
+      "checkedAt": "2026-11-29",
+      "method": "official_page_review"
+    }
+  },
+  {
+    "name": "ARIA Authoring Practices Guide",
+    "url": "https://www.w3.org/WAI/ARIA/apg/",
+    "category": "design",
+    "subcategory": "Доступность интерфейсов",
+    "description": "Руководство W3C с примерами доступных вкладок, диалогов, меню и других виджетов. Показывает роли, состояния, работу фокуса и клавиатуры.",
+    "tags": [
+      "доступность",
+      "клавиатура",
+      "шаблоны интерфейса"
+    ],
+    "source": "https://www.w3.org/WAI/ARIA/apg/",
+    "checkedAt": "2026-11-29",
+    "linkCheck": {
+      "status": "reachable",
+      "sourceUrl": "https://www.w3.org/WAI/ARIA/apg/",
+      "checkedAt": "2026-11-29",
+      "method": "official_page_review"
+    }
+  },
+  {
+    "name": "SVG на MDN",
+    "url": "https://developer.mozilla.org/ru/docs/Web/SVG",
+    "category": "graphics",
+    "subcategory": "Векторная графика",
+    "description": "Русскоязычная точка входа в SVG: справочники элементов и атрибутов, уроки по координатам, фигурам и применению в вебе.",
+    "tags": [
+      "вектор",
+      "справочник",
+      "веб"
+    ],
+    "source": "https://developer.mozilla.org/ru/docs/Web/SVG",
+    "checkedAt": "2026-11-29",
+    "linkCheck": {
+      "status": "reachable",
+      "sourceUrl": "https://developer.mozilla.org/ru/docs/Web/SVG",
+      "checkedAt": "2026-11-29",
+      "method": "official_page_review"
+    }
+  },
+  {
+    "name": "Документация Podman",
+    "url": "https://docs.podman.io/en/latest/",
+    "category": "virtualization",
+    "subcategory": "Контейнеры",
+    "description": "Официальное руководство по OCI-контейнерам с Podman. Объясняет сборку образов, запуск и управление контейнерами без центрального демона.",
+    "tags": [
+      "контейнеры",
+      "образы",
+      "развёртывание"
+    ],
+    "source": "https://docs.podman.io/en/latest/",
+    "checkedAt": "2026-11-29",
+    "linkCheck": {
+      "status": "reachable",
+      "sourceUrl": "https://docs.podman.io/en/latest/",
+      "checkedAt": "2026-11-29",
+      "method": "official_page_review"
+    }
+  },
+  {
+    "name": "Документация KiCad",
+    "url": "https://docs.kicad.org/",
+    "category": "cad",
+    "subcategory": "Проектирование плат",
+    "description": "Руководства KiCad по версиям: создание схем, разводка печатных плат и подготовка физических данных для изготовления.",
+    "tags": [
+      "электроника",
+      "схемы",
+      "платы"
+    ],
+    "source": "https://docs.kicad.org/",
+    "checkedAt": "2026-11-29",
+    "linkCheck": {
+      "status": "reachable",
+      "sourceUrl": "https://docs.kicad.org/",
+      "checkedAt": "2026-11-29",
+      "method": "official_page_review"
+    }
+  },
+  {
+    "name": "WCAG 2.2",
+    "url": "https://www.w3.org/TR/WCAG22/",
+    "category": "design",
+    "subcategory": "Доступность интерфейсов",
+    "description": "Нормативный текст W3C с проверяемыми критериями доступности веб-контента. Используйте для аудита интерфейса по уровням A, AA и AAA.",
+    "tags": [
+      "доступность",
+      "стандарт",
+      "аудит"
+    ],
+    "source": "https://www.w3.org/TR/WCAG22/",
+    "checkedAt": "2026-11-29",
+    "linkCheck": {
+      "status": "reachable",
+      "sourceUrl": "https://www.w3.org/TR/WCAG22/",
+      "checkedAt": "2026-11-29",
+      "method": "official_page_review"
+    }
+  },
+  {
+    "name": "Autodesk Fusion для личного использования",
+    "url": "https://www.autodesk.com/products/fusion-360/personal",
+    "category": "cad",
+    "subcategory": "Моделирование и обработка",
+    "description": "Официальное сравнение личной и коммерческой версий Autodesk Fusion. Помогает проверить ограничения CAD/CAM перед выбором редакции.",
+    "tags": [
+      "сравнение версий",
+      "лицензирование",
+      "обработка"
+    ],
+    "source": "https://www.autodesk.com/products/fusion-360/personal",
+    "checkedAt": "2026-11-29",
+    "linkCheck": {
+      "status": "reachable",
+      "sourceUrl": "https://www.autodesk.com/products/fusion-360/personal",
+      "checkedAt": "2026-11-29",
+      "method": "official_page_review"
+    }
   }
 ]
