@@ -2839,12 +2839,14 @@
   {
     "name": "Windows Presentation Foundation (WPF) | GitHub",
     "url": "https://github.com/dotnet/wpf",
-    "description": "Ресурс раздела «Основы» из открытой подборки Carlos487/awesome-wpf.",
+    "description": "Исходный код платформы WPF для настольных приложений .NET.",
     "category": "wpf",
     "tags": [
       "Основы",
       "Подборка",
-      "GitHub"
+      "GitHub",
+      "Технические ресурсы",
+      "Разработка Windows"
     ]
   },
   {
@@ -2870,12 +2872,14 @@
   {
     "name": "WPF-Samples",
     "url": "https://github.com/microsoft/WPF-Samples",
-    "description": "Ресурс раздела «Основы» из открытой подборки Carlos487/awesome-wpf.",
+    "description": "Примеры XAML, привязок данных и элементов управления WPF.",
     "category": "wpf",
     "tags": [
       "Основы",
       "Подборка",
-      "GitHub"
+      "GitHub",
+      "Технические ресурсы",
+      "Разработка Windows"
     ]
   },
   {
@@ -2965,12 +2969,14 @@
   {
     "name": "Mahapps.Metro",
     "url": "https://github.com/MahApps/MahApps.Metro",
-    "description": "Ресурс раздела «Наборы компонентов» из открытой подборки Carlos487/awesome-wpf.",
+    "description": "Оформление и элементы управления WPF.",
     "category": "wpf",
     "tags": [
       "Наборы компонентов",
       "Подборка",
-      "GitHub"
+      "GitHub",
+      "Технические ресурсы",
+      "Разработка Windows"
     ]
   },
   {
@@ -2987,12 +2993,14 @@
   {
     "name": "Material Design In XAML Toolkit",
     "url": "https://github.com/MaterialDesignInXAML/MaterialDesignInXamlToolkit",
-    "description": "Ресурс раздела «Наборы компонентов» из открытой подборки Carlos487/awesome-wpf.",
+    "description": "Компоненты Material Design для WPF.",
     "category": "wpf",
     "tags": [
       "Наборы компонентов",
       "Подборка",
-      "GitHub"
+      "GitHub",
+      "Технические ресурсы",
+      "Разработка Windows"
     ]
   },
   {
@@ -3107,7 +3115,10 @@
     "description": "Компоненты Fluent Design для WPF.",
     "category": "wpf",
     "tags": [
-      "Рекомендуемые"
+      "Рекомендуемые",
+      "GitHub",
+      "Технические ресурсы",
+      "Разработка Windows"
     ]
   },
   {
@@ -3662,12 +3673,14 @@
   {
     "name": "Prism",
     "url": "https://github.com/PrismLibrary/Prism",
-    "description": "Ресурс раздела «Библиотеки» из открытой подборки Carlos487/awesome-wpf.",
+    "description": "Модульная архитектура и MVVM для XAML-приложений.",
     "category": "wpf",
     "tags": [
       "Библиотеки",
       "Подборка",
-      "GitHub"
+      "GitHub",
+      "Технические ресурсы",
+      "Разработка Windows"
     ]
   },
   {
@@ -15896,28 +15909,37 @@
   {
     "name": "FreeCAD",
     "url": "https://github.com/FreeCAD/FreeCAD",
-    "description": "Параметрическое CAD-моделирование.",
+    "description": "Параметрическое 3D-моделирование и рабочие среды CAD/CAM.",
     "category": "cad",
     "tags": [
-      "Рекомендуемые"
+      "Рекомендуемые",
+      "GitHub",
+      "Технические ресурсы",
+      "CAD / CAM"
     ]
   },
   {
     "name": "OpenCAMLib",
     "url": "https://github.com/aewallin/opencamlib",
-    "description": "Библиотека алгоритмов CAM.",
+    "description": "Алгоритмы расчёта траекторий режущего инструмента.",
     "category": "cad",
     "tags": [
-      "Рекомендуемые"
+      "Рекомендуемые",
+      "GitHub",
+      "Технические ресурсы",
+      "CAD / CAM"
     ]
   },
   {
     "name": "LinuxCNC",
     "url": "https://github.com/LinuxCNC/linuxcnc",
-    "description": "Открытая система управления ЧПУ.",
+    "description": "Открытая система управления станками ЧПУ.",
     "category": "cad",
     "tags": [
-      "Рекомендуемые"
+      "Рекомендуемые",
+      "GitHub",
+      "Технические ресурсы",
+      "CAD / CAM"
     ]
   },
   {
@@ -15963,6 +15985,171 @@
     "category": "tools",
     "tags": [
       "Рекомендуемые"
+    ]
+  },
+  {
+    "name": "OpenSCAD",
+    "url": "https://github.com/openscad/openscad",
+    "description": "Создание параметрических 3D-моделей посредством текстового описания.",
+    "category": "cad",
+    "tags": [
+      "GitHub",
+      "Технические ресурсы",
+      "CAD / CAM"
+    ]
+  },
+  {
+    "name": "CadQuery",
+    "url": "https://github.com/CadQuery/cadquery",
+    "description": "Программное построение параметрических CAD-моделей на Python.",
+    "category": "cad",
+    "tags": [
+      "GitHub",
+      "Технические ресурсы",
+      "CAD / CAM"
+    ]
+  },
+  {
+    "name": "build123d",
+    "url": "https://github.com/gumyr/build123d",
+    "description": "Библиотека Python для построения твердотельных CAD-моделей.",
+    "category": "cad",
+    "tags": [
+      "GitHub",
+      "Технические ресурсы",
+      "CAD / CAM"
+    ]
+  },
+  {
+    "name": "Open CASCADE",
+    "url": "https://github.com/Open-Cascade-SAS/OCCT",
+    "description": "Геометрическое ядро для разработки CAD-приложений.",
+    "category": "cad",
+    "tags": [
+      "GitHub",
+      "Технические ресурсы",
+      "CAD / CAM"
+    ]
+  },
+  {
+    "name": "LibreCAD",
+    "url": "https://github.com/LibreCAD/LibreCAD",
+    "description": "Двумерное CAD-черчение.",
+    "category": "cad",
+    "tags": [
+      "GitHub",
+      "Технические ресурсы",
+      "CAD / CAM"
+    ]
+  },
+  {
+    "name": "SolveSpace",
+    "url": "https://github.com/solvespace/solvespace",
+    "description": "Параметрическое моделирование с геометрическими ограничениями.",
+    "category": "cad",
+    "tags": [
+      "GitHub",
+      "Технические ресурсы",
+      "CAD / CAM"
+    ]
+  },
+  {
+    "name": "CAMotics",
+    "url": "https://github.com/CauldronDevelopmentLLC/CAMotics",
+    "description": "Трёхмерная симуляция обработки по G-коду.",
+    "category": "cad",
+    "tags": [
+      "GitHub",
+      "Технические ресурсы",
+      "CAD / CAM"
+    ]
+  },
+  {
+    "name": "GRBL",
+    "url": "https://github.com/gnea/grbl",
+    "description": "Контроллер движения для станков на микроконтроллерах.",
+    "category": "cad",
+    "tags": [
+      "GitHub",
+      "Технические ресурсы",
+      "CAD / CAM"
+    ]
+  },
+  {
+    "name": "grblHAL",
+    "url": "https://github.com/grblHAL/core",
+    "description": "Ядро контроллера ЧПУ для различных аппаратных платформ.",
+    "category": "cad",
+    "tags": [
+      "GitHub",
+      "Технические ресурсы",
+      "CAD / CAM"
+    ]
+  },
+  {
+    "name": "Avalonia",
+    "url": "https://github.com/AvaloniaUI/Avalonia",
+    "description": "Кроссплатформенная библиотека интерфейсов на XAML.",
+    "category": "wpf",
+    "tags": [
+      "GitHub",
+      "Технические ресурсы",
+      "Разработка Windows"
+    ]
+  },
+  {
+    "name": "CommunityToolkit.Mvvm",
+    "url": "https://github.com/CommunityToolkit/dotnet",
+    "description": "Инструменты для MVVM и разработки приложений .NET.",
+    "category": "wpf",
+    "tags": [
+      "GitHub",
+      "Технические ресурсы",
+      "Разработка Windows"
+    ]
+  },
+  {
+    "name": "WiX Toolset",
+    "url": "https://github.com/wixtoolset/wix",
+    "description": "Создание MSI-установщиков Windows.",
+    "category": "wpf",
+    "tags": [
+      "GitHub",
+      "Технические ресурсы",
+      "Разработка Windows"
+    ]
+  },
+  {
+    "name": "Velopack",
+    "url": "https://github.com/velopack/velopack",
+    "description": "Упаковка и обновление настольных приложений.",
+    "category": "wpf",
+    "tags": [
+      "GitHub",
+      "Технические ресурсы",
+      "Разработка Windows"
+    ]
+  },
+  {
+    "name": "Inno Setup",
+    "url": "https://github.com/jrsoftware/issrc",
+    "description": "Создание установщиков Windows.",
+    "category": "wpf",
+    "tags": [
+      "GitHub",
+      "Технические ресурсы",
+      "Разработка Windows"
+    ]
+  },
+  {
+    "name": "Squirrel.Windows",
+    "url": "https://github.com/Squirrel/Squirrel.Windows",
+    "description": "Установка и обновление приложений Windows.",
+    "category": "wpf",
+    "tags": [
+      "GitHub",
+      "Технические ресурсы",
+      "Разработка Windows"
     ]
   }
 ]
