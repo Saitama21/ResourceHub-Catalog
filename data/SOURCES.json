@@ -46,5 +46,10 @@
     "https://github.com/lucide-icons/lucide",
     "https://github.com/microsoft/PowerToys"
   ],
-  "notes": "Individual URLs not checked. Imported descriptions identify source sections."
+  "notes": "Исторические исходные подборки. Доступность отдельных URL первоначально не проверялась. Уточнения по каждой карточке находятся в source, githubMetaSource и linkCheck; catalogSource хранит исходную подборку.",
+  "baselineCommit": "14ce3d6cc75006a3e54fa46ee02f152299622815",
+  "verification": {
+    "date": "2026-11-29",
+    "method": "Сбор метаданных GitHub и сверка официальной документации, сайтов и репозиториев. Русские описания отредактированы отдельно. Непроверенные медиа не копируются."
+  }
 }
