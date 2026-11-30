@@ -22,6 +22,10 @@ MAX_BODY = 384 * 1024
 TRACKING = {'fbclid', 'gclid', 'mc_cid', 'mc_eid'}
 RETRY = {429, 500, 502, 503, 504}
 GITHUB = 'api.github.com'
+# Reviewed replacements only; identity and all exported favorite keys remain unchanged.
+REVIEWED_LINKS = {
+    'https://www.freecadweb.org/': 'https://github.com/FreeCAD/FreeCAD/releases/latest',
+}
 REPO = re.compile(r'^/[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+/?$')
 CATEGORIES = {'pwa','wpf','design','graphics','tools','docs','security','cad','opensource','other','ai','virtualization'}
 
@@ -203,8 +207,13 @@ def status_name(status):
     if status>=500: return 'server_error'
     return 'http_error'
 
+def scan_target(row):
+    stable_url=row['url']
+    destination=REVIEWED_LINKS.get(identity(stable_url))
+    return destination if destination and row.get('officialUrl')==destination else stable_url
+
 def collect(row,http):
-    url=row['url']
+    url=scan_target(row)
     checked=now()
     result={}
     repo=repo_for(url)
@@ -272,6 +281,11 @@ def merge(base, *overlays):
             key=identity(row['url'])
             if key in rows:
                 old=rows[key]
+                target=scan_target(old)
+                evidence=row.get('linkCheck') or {}
+                if target!=old['url'] and evidence.get('sourceUrl') and evidence['sourceUrl']!=target:
+                    # Discard scans of an obsolete target, including their metadata.
+                    continue
                 rows[key]={**old,**{k:v for k,v in row.items() if k!='url' and v is not None}}
             else:
                 rows[key]=row.copy()
@@ -347,8 +361,11 @@ def main():
         http=Http(args.delay,args.attempts,args.timeout,trust_proxy_dns=args.trust_proxy_dns)
         for row in rows:
             key=identity(row['url'])
-            if args.source!='all' and bool(repo_for(row['url']))!=(args.source=='github'): continue
+            target=scan_target(row)
+            if args.source!='all' and bool(repo_for(target))!=(args.source=='github'): continue
             existing=by_key.get(key)
+            if target!=row['url'] and existing and (existing.get('linkCheck') or {}).get('sourceUrl')!=target:
+                existing=None
             if existing and (not args.retry_failed or existing.get('linkCheck',{}).get('status')=='reachable'): continue
             if args.limit is not None and n>=args.limit: break
             try: meta=collect(row,http)
