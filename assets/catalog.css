@@ -15,3 +15,12 @@
 
 /* Imported or unusually long metadata must wrap within its card. */
 .resource-meta .chip{max-width:100%;overflow-wrap:anywhere}
+
+/* A one-column tile grid and a list are otherwise identical on phones.
+   Keep all information but give list rows a denser rhythm and a trailing action. */
+@media(max-width:720px){
+  .resource-grid[data-view=list]{gap:8px}
+  .resource-grid[data-view=list] .resource{padding:12px;gap:7px}
+  .resource-grid[data-view=list] .resource-mark{width:34px;height:34px;border-radius:10px}
+  .resource-grid[data-view=list] .resource>a{justify-self:end}
+}
