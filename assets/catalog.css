@@ -3,3 +3,15 @@
 @media(min-width:721px){.shell{grid-template-columns:278px minmax(0,1fr)}.sidebar{gap:18px;padding:18px 14px;scrollbar-width:thin;scrollbar-color:var(--border) transparent}.sidebar nav{gap:2px}.sidebar .nav-button{padding:7px 9px;min-height:36px;font-size:13px;white-space:nowrap}.sidebar-foot{gap:6px}.brand .small{font-size:11px}.sidebar::-webkit-scrollbar{width:5px}.sidebar::-webkit-scrollbar-thumb{background:var(--border);border-radius:8px}}
 
 .verified-meta{align-items:center}.verified-meta .chip:first-child{color:var(--accent)}.resource-grid[data-view=list] .verified-meta{grid-column:2;grid-row:auto}@media(max-width:720px){.resource-grid[data-view=list] .verified-meta{grid-column:auto}}
+
+/* Keep native option widths from widening the page on compact viewports. */
+.filters #subcategory{max-width:100%}
+
+/* Use the existing compact list layout when the desktop sidebar leaves too little room. */
+@media(min-width:721px) and (max-width:900px){
+  .resource-grid[data-view=list] .resource{grid-template-columns:minmax(0,1fr)}
+  .resource-grid[data-view=list] .resource-meta,.resource-grid[data-view=list] .resource>a{grid-column:auto;grid-row:auto}
+}
+
+/* Imported or unusually long metadata must wrap within its card. */
+.resource-meta .chip{max-width:100%;overflow-wrap:anywhere}
