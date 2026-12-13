@@ -346,6 +346,9 @@ def main():
             parser.error('Для этого режима настройте доверенные HTTP_PROXY и HTTPS_PROXY.')
         http=Http(args.delay,args.attempts,args.timeout,trust_proxy_dns=args.trust_proxy_dns)
         for row in rows:
+            # 21st.dev terms prohibit automated marketplace collection; keep its catalog link manual.
+            host=url_parts(row['url']).hostname.rstrip('.').lower()
+            if host=='21st.dev' or host.endswith('.21st.dev'): continue
             key=identity(row['url'])
             if args.source!='all' and bool(repo_for(row['url']))!=(args.source=='github'): continue
             existing=by_key.get(key)

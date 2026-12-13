@@ -21744,5 +21744,818 @@
       "checkedAt": "2026-11-29",
       "method": "official_page_review"
     }
+  },
+  {
+    "name": "Minimal Gallery",
+    "url": "https://minimal.gallery/",
+    "description": "Отобранные сайты для изучения композиции, типографики и навигации. Бесплатный просмотр; шаблоны сторонних авторов могут быть платными. Скриншоты и материалы не переносить в продукт или ресурсный каталог без разрешения.",
+    "category": "design",
+    "subcategory": "Галереи и референсы",
+    "tags": [
+      "композиция",
+      "типографика",
+      "веб-референсы"
+    ],
+    "source": "https://minimal.gallery/legal/",
+    "license": "Только референс",
+    "checkedAt": "2026-12-11",
+    "linkCheck": {
+      "status": "reachable",
+      "checkedAt": "2026-12-11",
+      "sourceUrl": "https://minimal.gallery/",
+      "method": "primary_source_review"
+    }
+  },
+  {
+    "name": "Kage",
+    "url": "https://kage.design/",
+    "description": "Поиск интерфейсных референсов и подготовка промптов по компонентам. Бесплатный просмотр. Сгенерированные Kage промпты можно адаптировать коммерчески; это не лицензия на скриншоты и бренды исходных сайтов.",
+    "category": "design",
+    "subcategory": "Галереи и референсы",
+    "tags": [
+      "референсы",
+      "промпты",
+      "MCP"
+    ],
+    "source": "https://kage.design/terms",
+    "license": "Условия Kage; материалы третьих лиц отдельно",
+    "checkedAt": "2026-12-11",
+    "linkCheck": {
+      "status": "reachable",
+      "checkedAt": "2026-12-11",
+      "sourceUrl": "https://kage.design/",
+      "method": "primary_source_review"
+    }
+  },
+  {
+    "name": "Appshot",
+    "url": "https://www.appshot.gallery/",
+    "description": "Галерея скриншотов и иконок приложений App Store. Публичные примеры бесплатны, функции аккаунта имеют подписку. Подходит для планирования витрины, но не для копирования чужих изображений.",
+    "category": "design",
+    "subcategory": "Галереи и референсы",
+    "tags": [
+      "App Store",
+      "скриншоты",
+      "иконки"
+    ],
+    "source": "https://www.appshot.gallery/about",
+    "license": "Только референс",
+    "checkedAt": "2026-12-11",
+    "linkCheck": {
+      "status": "reachable",
+      "checkedAt": "2026-12-11",
+      "sourceUrl": "https://www.appshot.gallery/",
+      "method": "primary_source_review"
+    }
+  },
+  {
+    "name": "The Component Gallery",
+    "url": "https://component.gallery/",
+    "description": "Справочник паттернов интерфейса со ссылками на реальные дизайн-системы: таблицы, деревья, вкладки и диалоги. Публичный бесплатный просмотр; права на каждый пример проверяются в исходной дизайн-системе.",
+    "category": "design",
+    "subcategory": "Галереи и референсы",
+    "tags": [
+      "паттерны",
+      "доступность",
+      "дизайн-системы"
+    ],
+    "source": "https://component.gallery/about/",
+    "license": "По первоисточнику каждого примера",
+    "checkedAt": "2026-12-11",
+    "linkCheck": {
+      "status": "reachable",
+      "checkedAt": "2026-12-11",
+      "sourceUrl": "https://component.gallery/",
+      "method": "primary_source_review"
+    }
+  },
+  {
+    "name": "DESIGNmd",
+    "url": "https://designmd.ai/",
+    "description": "Библиотека DESIGN.md: дизайн-токены, правила интерфейса и визуальные спецификации. Публичные материалы и бесплатный доступ через CLI; лицензию и атрибуцию проверять в карточке каждой спецификации.",
+    "category": "design",
+    "subcategory": "Спецификации дизайна",
+    "tags": [
+      "DESIGN.md",
+      "дизайн-токены",
+      "CLI"
+    ],
+    "source": "https://designmd.ai/terms",
+    "license": "Лицензия каждой спецификации",
+    "checkedAt": "2026-12-11",
+    "linkCheck": {
+      "status": "reachable",
+      "checkedAt": "2026-12-11",
+      "sourceUrl": "https://designmd.ai/",
+      "method": "primary_source_review"
+    }
+  },
+  {
+    "name": "Refero Styles",
+    "url": "https://styles.refero.design/",
+    "description": "Веб-референсы с разборами типографики, цветов и отступов и экспортом токенов. Публичная бета; лицензия на коммерческий перенос исходных шрифтов, брендов и элементов не подтверждена.",
+    "category": "design",
+    "subcategory": "Спецификации дизайна",
+    "tags": [
+      "дизайн-токены",
+      "CSS",
+      "типографика"
+    ],
+    "source": "https://styles.refero.design/",
+    "license": "Только референс до проверки материалов",
+    "checkedAt": "2026-12-11",
+    "linkCheck": {
+      "status": "reachable",
+      "checkedAt": "2026-12-11",
+      "sourceUrl": "https://styles.refero.design/",
+      "method": "primary_source_review"
+    }
+  },
+  {
+    "name": "Jiro",
+    "url": "https://jiro.build/",
+    "description": "Промпты, шаблоны и живые превью для быстрого прототипирования. Есть бесплатные примеры и премиальная библиотека. Допустим готовый коммерческий продукт, но не перепродажа исходных шаблонов или перепаковка в UI-кит.",
+    "category": "design",
+    "subcategory": "Промпты и шаблоны",
+    "tags": [
+      "промпты",
+      "шаблоны",
+      "прототипы"
+    ],
+    "source": "https://jiro.build/terms-conditions",
+    "license": "Коммерческий конечный продукт по условиям Jiro",
+    "checkedAt": "2026-12-11",
+    "linkCheck": {
+      "status": "reachable",
+      "checkedAt": "2026-12-11",
+      "sourceUrl": "https://jiro.build/",
+      "method": "primary_source_review"
+    }
+  },
+  {
+    "name": "VibePrompt",
+    "url": "https://vibeprompts.dev/",
+    "description": "Подборка промптов для навигации и других веб-паттернов, включая нижнюю панель. Публичный просмотр; права на коммерческое копирование примеров и платные возможности не подтверждены.",
+    "category": "design",
+    "subcategory": "Промпты и шаблоны",
+    "tags": [
+      "промпты",
+      "навигация",
+      "Tailwind"
+    ],
+    "source": "https://vibeprompts.dev/nav/",
+    "license": "Только референс; лицензия примеров не подтверждена",
+    "checkedAt": "2026-12-11",
+    "linkCheck": {
+      "status": "reachable",
+      "checkedAt": "2026-12-11",
+      "sourceUrl": "https://vibeprompts.dev/",
+      "method": "primary_source_review"
+    }
+  },
+  {
+    "name": "21st.dev",
+    "url": "https://21st.dev/",
+    "description": "Площадка поиска веб-компонентов с бесплатным просмотром и платными инструментами. Лицензия зависит от автора. Каталог хранит лишь ссылку и собственное описание, без импорта содержимого площадки.",
+    "category": "design",
+    "subcategory": "Библиотеки компонентов",
+    "tags": [
+      "React",
+      "реестр компонентов",
+      "ручная проверка"
+    ],
+    "source": "https://21st.dev/terms",
+    "license": "Лицензия каждого компонента; правила площадки отдельно",
+    "checkedAt": "2026-12-11",
+    "linkCheck": {
+      "status": "reachable",
+      "checkedAt": "2026-12-11",
+      "sourceUrl": "https://21st.dev/",
+      "method": "manual_reference"
+    }
+  },
+  {
+    "name": "shadcn/ui",
+    "url": "https://ui.shadcn.com/",
+    "description": "Код React-компонентов, который добавляется в проект: диалоги, таблицы, навигация и формы. Бесплатное ядро MIT, пригодно для коммерческого использования с сохранением требуемого уведомления.",
+    "category": "design",
+    "subcategory": "Библиотеки компонентов",
+    "tags": [
+      "React",
+      "доступность",
+      "таблицы",
+      "диалоги"
+    ],
+    "source": "https://github.com/shadcn-ui/ui/blob/main/LICENSE.md",
+    "license": "MIT",
+    "checkedAt": "2026-12-11",
+    "linkCheck": {
+      "status": "reachable",
+      "checkedAt": "2026-12-11",
+      "sourceUrl": "https://ui.shadcn.com/",
+      "method": "primary_source_review"
+    }
+  },
+  {
+    "name": "Aceternity UI",
+    "url": "https://ui.aceternity.com/",
+    "description": "React-компоненты с визуальными эффектами и анимацией. Бесплатный реестр и платные блоки. Коммерческие конечные продукты допускаются по условиям поставщика; нельзя переиздавать набор как свою библиотеку.",
+    "category": "design",
+    "subcategory": "Библиотеки компонентов",
+    "tags": [
+      "React",
+      "Motion",
+      "карточки"
+    ],
+    "source": "https://ui.aceternity.com/licence",
+    "license": "Условия поставщика; не blanket MIT",
+    "checkedAt": "2026-12-11",
+    "linkCheck": {
+      "status": "reachable",
+      "checkedAt": "2026-12-11",
+      "sourceUrl": "https://ui.aceternity.com/",
+      "method": "primary_source_review"
+    }
+  },
+  {
+    "name": "Magic UI",
+    "url": "https://magicui.design/",
+    "description": "React-компоненты для анимированных карточек и демонстрационных экранов. Бесплатное MIT-ядро и отдельный платный Magic UI Pro; лицензия Pro не даёт права перепаковывать набор.",
+    "category": "design",
+    "subcategory": "Библиотеки компонентов",
+    "tags": [
+      "React",
+      "Motion",
+      "Dock",
+      "карточки"
+    ],
+    "source": "https://github.com/magicuidesign/magicui/blob/main/LICENSE.md",
+    "license": "MIT (ядро); Pro отдельно",
+    "checkedAt": "2026-12-11",
+    "linkCheck": {
+      "status": "reachable",
+      "checkedAt": "2026-12-11",
+      "sourceUrl": "https://magicui.design/",
+      "method": "primary_source_review"
+    }
+  },
+  {
+    "name": "Anime.js",
+    "url": "https://animejs.com/",
+    "description": "Движок JavaScript для DOM, SVG и таймлайнов без обязательных runtime-зависимостей. MIT для ядра; Animator Kit является отдельным платным инструментом. Подходит для малых локальных эффектов без React.",
+    "category": "design",
+    "subcategory": "Микроанимации",
+    "tags": [
+      "Vanilla JS",
+      "React",
+      "SVG",
+      "микроанимации"
+    ],
+    "source": "https://github.com/juliangarnier/anime",
+    "license": "MIT (ядро); Animator Kit отдельно",
+    "checkedAt": "2026-12-11",
+    "linkCheck": {
+      "status": "reachable",
+      "checkedAt": "2026-12-11",
+      "sourceUrl": "https://animejs.com/",
+      "method": "primary_source_review"
+    }
+  },
+  {
+    "name": "Motion Primitives",
+    "url": "https://motion-primitives.com/",
+    "description": "Готовые React-заготовки для раскрытия, переходов и диалогов. Бесплатное ядро MIT; платные Pro-примеры допускаются в конечном продукте по отдельным условиям, но не для перепубликации набора.",
+    "category": "design",
+    "subcategory": "Микроанимации",
+    "tags": [
+      "React",
+      "Motion",
+      "микроанимации"
+    ],
+    "source": "https://github.com/ibelick/motion-primitives/blob/main/LICENCE.md",
+    "license": "MIT (ядро); Pro отдельно",
+    "checkedAt": "2026-12-11",
+    "linkCheck": {
+      "status": "reachable",
+      "checkedAt": "2026-12-11",
+      "sourceUrl": "https://motion-primitives.com/",
+      "method": "primary_source_review"
+    }
+  },
+  {
+    "name": "Kinetics",
+    "url": "https://kinetics.colorion.co/",
+    "description": "Галерея микровзаимодействий и генераторы CSS. Публичный просмотр; платная версия показана как лист ожидания. Открытый репозиторий не означает разрешение копировать произвольные демо.",
+    "category": "design",
+    "subcategory": "Микроанимации",
+    "tags": [
+      "CSS",
+      "пружины",
+      "референсы"
+    ],
+    "source": "https://github.com/ckissi/kinetics",
+    "license": "Лицензия репозитория не подтверждена",
+    "checkedAt": "2026-12-11",
+    "linkCheck": {
+      "status": "reachable",
+      "checkedAt": "2026-12-11",
+      "sourceUrl": "https://kinetics.colorion.co/",
+      "method": "primary_source_review"
+    }
+  },
+  {
+    "name": "MicroKit UI",
+    "url": "https://microkit.co/",
+    "description": "Копируемые микровзаимодействия для полей, вкладок и индикаторов. Бесплатный код MIT; часть CSS-примеров подходит для Vanilla, другие требуют React, Tailwind или Lucide.",
+    "category": "design",
+    "subcategory": "Микроанимации",
+    "tags": [
+      "CSS",
+      "React",
+      "микроанимации",
+      "поля"
+    ],
+    "source": "https://github.com/henriquegpb/microkit",
+    "license": "MIT",
+    "checkedAt": "2026-12-11",
+    "linkCheck": {
+      "status": "reachable",
+      "checkedAt": "2026-12-11",
+      "sourceUrl": "https://microkit.co/",
+      "method": "primary_source_review"
+    }
+  },
+  {
+    "name": "mapcn",
+    "url": "https://www.mapcn.dev/",
+    "description": "Картографические компоненты React: маркеры, легенды, всплывающие окна и слои. Код MIT, но лицензии и офлайн-хранение тайлов регулирует провайдер; бесплатный MIT не распространяется на CARTO.",
+    "category": "design",
+    "subcategory": "Библиотеки компонентов",
+    "tags": [
+      "React",
+      "MapLibre",
+      "карты",
+      "WebGL"
+    ],
+    "source": "https://github.com/AnmolSaini16/mapcn/blob/main/LICENSE",
+    "license": "MIT (код); тайлы отдельно",
+    "checkedAt": "2026-12-11",
+    "linkCheck": {
+      "status": "reachable",
+      "checkedAt": "2026-12-11",
+      "sourceUrl": "https://www.mapcn.dev/",
+      "method": "primary_source_review"
+    }
+  },
+  {
+    "name": "Uiverse",
+    "url": "https://uiverse.io/",
+    "description": "Публичные фрагменты для кнопок, карточек и индикаторов. Код в официальном репозитории элементов MIT; проверять лицензии сторонних изображений и источники конкретного примера.",
+    "category": "design",
+    "subcategory": "Библиотеки компонентов",
+    "tags": [
+      "Vanilla JS",
+      "CSS",
+      "карточки",
+      "индикаторы"
+    ],
+    "source": "https://github.com/uiverse-io/galaxy",
+    "license": "MIT (официальный репозиторий элементов)",
+    "checkedAt": "2026-12-11",
+    "linkCheck": {
+      "status": "reachable",
+      "checkedAt": "2026-12-11",
+      "sourceUrl": "https://uiverse.io/",
+      "method": "primary_source_review"
+    }
+  },
+  {
+    "name": "Liquid Glass by Sam Asante",
+    "url": "https://glass.samasante.com/",
+    "description": "React-компонент оптического стекла. Бесплатный MIT-пакет; платный тариф не подтверждён. На WebKit механизм не равнозначен произвольной рефракции всего живого фона.",
+    "category": "design",
+    "subcategory": "Liquid Glass",
+    "tags": [
+      "React",
+      "Liquid Glass",
+      "SVG",
+      "WebKit"
+    ],
+    "source": "https://github.com/samasante/liquid-glass",
+    "license": "MIT",
+    "checkedAt": "2026-12-11",
+    "linkCheck": {
+      "status": "reachable",
+      "checkedAt": "2026-12-11",
+      "sourceUrl": "https://glass.samasante.com/",
+      "method": "primary_source_review"
+    }
+  },
+  {
+    "name": "Kitbitz",
+    "url": "https://kitbitz.art/",
+    "description": "Рисованные SVG/PNG для иллюстраций и пустых состояний. Исходные ассеты CC0, в том числе для коммерческого использования; это не лицензия на весь сайт, инструменты или сторонние марки.",
+    "category": "graphics",
+    "subcategory": "Иконки и иллюстрации",
+    "tags": [
+      "SVG",
+      "PNG",
+      "иллюстрации"
+    ],
+    "source": "https://github.com/CaptExcellent/kits-library-assets",
+    "license": "CC0-1.0 (ассеты)",
+    "checkedAt": "2026-12-11",
+    "linkCheck": {
+      "status": "reachable",
+      "checkedAt": "2026-12-11",
+      "sourceUrl": "https://kitbitz.art/",
+      "method": "primary_source_review"
+    }
+  },
+  {
+    "name": "3dicons",
+    "url": "https://3dicons.co/",
+    "description": "Объёмные декоративные иконки, бесплатный открытый набор CC0. Подходит для онбординга, а не для точных технических пиктограмм. Проверять происхождение конкретного файла и сторонние марки.",
+    "category": "graphics",
+    "subcategory": "Иконки и иллюстрации",
+    "tags": [
+      "PNG",
+      "Figma",
+      "3D-иконки"
+    ],
+    "source": "https://github.com/realvjy/3dicons",
+    "license": "CC0-1.0 (открытая коллекция)",
+    "checkedAt": "2026-12-11",
+    "linkCheck": {
+      "status": "reachable",
+      "checkedAt": "2026-12-11",
+      "sourceUrl": "https://3dicons.co/",
+      "method": "primary_source_review"
+    }
+  },
+  {
+    "name": "Simple Liquid Glass",
+    "url": "https://github.com/lucaperullo/simple-liquid-glass",
+    "description": "Компонент стеклянной оптики для React и Web Components. В Safari преломляет явно заданный фон через WebGL; без него доступно матовое CSS-стекло. Pro-эффекты не входят.",
+    "category": "design",
+    "subcategory": "Liquid Glass",
+    "tags": [
+      "Vanilla JS",
+      "React",
+      "Liquid Glass",
+      "WebGL"
+    ],
+    "source": "https://github.com/lucaperullo/simple-liquid-glass/blob/63e19ca447d2ee0748204bb3c3bff71565b491aa/LICENSE",
+    "license": "MIT (ядро)",
+    "checkedAt": "2026-12-13",
+    "linkCheck": {
+      "status": "reachable",
+      "checkedAt": "2026-12-13",
+      "sourceUrl": "https://github.com/lucaperullo/simple-liquid-glass",
+      "method": "primary_source_review"
+    },
+    "pricing": "Бесплатные исходники",
+    "githubRepo": "lucaperullo/simple-liquid-glass",
+    "sourceUrl": "https://github.com/lucaperullo/simple-liquid-glass/blob/63e19ca447d2ee0748204bb3c3bff71565b491aa/docs/frameworks/vanilla.md",
+    "officialUrl": "https://github.com/lucaperullo/simple-liquid-glass/blob/63e19ca447d2ee0748204bb3c3bff71565b491aa/demo/demo.html"
+  },
+  {
+    "name": "OpenGlass UI",
+    "url": "https://github.com/moekoelueker/open-glass-ui",
+    "description": "Кнопки, вкладки, меню и панели Liquid Glass для React. Базовые материалы на CSS, оптический WebGL-слой включается отдельно.",
+    "category": "design",
+    "subcategory": "Liquid Glass",
+    "tags": [
+      "React",
+      "CSS",
+      "WebGL",
+      "Liquid Glass"
+    ],
+    "source": "https://github.com/moekoelueker/open-glass-ui/blob/c5e04fcdd9f3964696ba2ab09f41f10224929006/LICENSE",
+    "license": "MIT",
+    "checkedAt": "2026-12-13",
+    "pricing": "Бесплатные исходники",
+    "githubRepo": "moekoelueker/open-glass-ui",
+    "sourceUrl": "https://moelueker.com/liquid-glass",
+    "officialUrl": "https://moelueker.com/liquid-glass",
+    "linkCheck": {
+      "status": "reachable",
+      "checkedAt": "2026-12-13",
+      "sourceUrl": "https://github.com/moekoelueker/open-glass-ui",
+      "method": "primary_source_review"
+    }
+  },
+  {
+    "name": "react-magic-ui",
+    "url": "https://github.com/tweeedlex/react-magic-ui",
+    "description": "Стеклянные кнопки, карточки, вкладки, поля и модальные окна для React без Tailwind. Преломление по краю работает в Chromium, в Safari остаётся размытие.",
+    "category": "design",
+    "subcategory": "Liquid Glass",
+    "tags": [
+      "React",
+      "CSS",
+      "Liquid Glass"
+    ],
+    "source": "https://github.com/tweeedlex/react-magic-ui/blob/2756ae5816e9bfa8965d121eb35babeb0e579b6f/LICENSE",
+    "license": "MIT",
+    "checkedAt": "2026-12-13",
+    "pricing": "Бесплатные исходники",
+    "githubRepo": "tweeedlex/react-magic-ui",
+    "sourceUrl": "https://github.com/tweeedlex/react-magic-ui/blob/2756ae5816e9bfa8965d121eb35babeb0e579b6f/README.md",
+    "officialUrl": "https://github.com/tweeedlex/react-magic-ui/blob/2756ae5816e9bfa8965d121eb35babeb0e579b6f/src/components/glass/__docs__/Glass.stories.tsx",
+    "linkCheck": {
+      "status": "reachable",
+      "checkedAt": "2026-12-13",
+      "sourceUrl": "https://github.com/tweeedlex/react-magic-ui",
+      "method": "primary_source_review"
+    }
+  },
+  {
+    "name": "Plasma UI",
+    "url": "https://github.com/CruxGarden/plasma-ui",
+    "description": "Перетаскиваемые стеклянные панели для React с преломлением и слиянием на WebGL-холсте. Лучше подходят для настольного рабочего пространства, чем для плотного мобильного интерфейса.",
+    "category": "design",
+    "subcategory": "Liquid Glass",
+    "tags": [
+      "React",
+      "WebGL",
+      "Liquid Glass",
+      "панели"
+    ],
+    "source": "https://github.com/CruxGarden/plasma-ui/blob/09ecfb73c589634b108802287496139591a5b886/LICENSE",
+    "license": "MIT",
+    "checkedAt": "2026-12-13",
+    "pricing": "Бесплатные исходники",
+    "githubRepo": "CruxGarden/plasma-ui",
+    "sourceUrl": "https://github.com/CruxGarden/plasma-ui/blob/09ecfb73c589634b108802287496139591a5b886/README.md",
+    "officialUrl": "https://cruxgarden.github.io/plasma-ui/",
+    "linkCheck": {
+      "status": "reachable",
+      "checkedAt": "2026-12-13",
+      "sourceUrl": "https://github.com/CruxGarden/plasma-ui",
+      "method": "primary_source_review"
+    }
+  },
+  {
+    "name": "liquefy-ui",
+    "url": "https://github.com/liquefy-ui/liquefy-ui",
+    "description": "Стеклянные React-компоненты с пружинными анимациями и установкой через реестр shadcn. Преломление живого фона в исходнике ограничено Chromium.",
+    "category": "design",
+    "subcategory": "Liquid Glass",
+    "tags": [
+      "React",
+      "Base UI",
+      "WebGL",
+      "Liquid Glass"
+    ],
+    "source": "https://github.com/liquefy-ui/liquefy-ui/blob/ad2689d058a98484f01f1331af54a5cd3fe2e874/LICENSE",
+    "license": "MIT",
+    "checkedAt": "2026-12-13",
+    "pricing": "Бесплатные исходники",
+    "githubRepo": "liquefy-ui/liquefy-ui",
+    "sourceUrl": "https://liquefy-ui.com/llms.txt",
+    "officialUrl": "https://liquefy-ui.com/",
+    "linkCheck": {
+      "status": "reachable",
+      "checkedAt": "2026-12-13",
+      "sourceUrl": "https://github.com/liquefy-ui/liquefy-ui",
+      "method": "primary_source_review"
+    }
+  },
+  {
+    "name": "LiquidGlass (exist08)",
+    "url": "https://github.com/exist08/liquid-glass-component",
+    "description": "React-обёртка для стеклянных карточек и кнопок. Эффект преломления использует SVG-фильтр; для Safari предусмотрен вариант с CSS-размытием.",
+    "category": "design",
+    "subcategory": "Liquid Glass",
+    "tags": [
+      "React",
+      "Next.js",
+      "Liquid Glass",
+      "SVG"
+    ],
+    "source": "https://github.com/exist08/liquid-glass-component/blob/68e805143b69fd57224c79eb80b723d19180e01a/LICENSE",
+    "license": "MIT",
+    "checkedAt": "2026-12-13",
+    "pricing": "Бесплатные исходники",
+    "githubRepo": "exist08/liquid-glass-component",
+    "sourceUrl": "https://github.com/exist08/liquid-glass-component/blob/68e805143b69fd57224c79eb80b723d19180e01a/README.md",
+    "officialUrl": "https://exist08.github.io/liquid-glass-component/",
+    "linkCheck": {
+      "status": "reachable",
+      "checkedAt": "2026-12-13",
+      "sourceUrl": "https://github.com/exist08/liquid-glass-component",
+      "method": "primary_source_review"
+    }
+  },
+  {
+    "name": "Motion UI (Blacknest)",
+    "url": "https://github.com/Rkj0123/motion-ui-skill",
+    "description": "Бесплатные примеры анимаций и компонентов для React: переходы, панели и стеклянные эффекты. Можно выбирать отдельные реализации, не подключая весь набор.",
+    "category": "design",
+    "subcategory": "Микроанимации",
+    "tags": [
+      "React",
+      "Motion",
+      "Tailwind",
+      "WebGL"
+    ],
+    "source": "https://github.com/Rkj0123/motion-ui-skill/blob/49da72da5d3604c4d6fb829fc6f02cef2810dabb/LICENSE",
+    "license": "MIT",
+    "checkedAt": "2026-12-13",
+    "pricing": "Бесплатные исходники",
+    "githubRepo": "Rkj0123/motion-ui-skill",
+    "sourceUrl": "https://blacknest.dev/motion/docs",
+    "officialUrl": "https://blacknest.dev/motion/",
+    "linkCheck": {
+      "status": "reachable",
+      "checkedAt": "2026-12-13",
+      "sourceUrl": "https://github.com/Rkj0123/motion-ui-skill",
+      "method": "primary_source_review"
+    }
+  },
+  {
+    "name": "Cult UI",
+    "url": "https://github.com/nolly-studio/cult-ui",
+    "description": "Открытые анимированные React-компоненты для shadcn: фоны, вкладки, карточки и стеклянные поверхности. Fluted Glass подходит как отдельная декоративная вставка.",
+    "category": "design",
+    "subcategory": "Библиотеки компонентов",
+    "tags": [
+      "React",
+      "Tailwind",
+      "Motion",
+      "shadcn",
+      "Liquid Glass"
+    ],
+    "source": "https://github.com/nolly-studio/cult-ui/blob/d71b1428b811c2779d46ea41b7ef8c9f9c9991c2/LICENSE.md",
+    "license": "MIT",
+    "checkedAt": "2026-12-13",
+    "pricing": "Бесплатные исходники",
+    "githubRepo": "nolly-studio/cult-ui",
+    "sourceUrl": "https://www.cult-ui.com/docs",
+    "officialUrl": "https://www.cult-ui.com/docs/components/fluted-glass",
+    "linkCheck": {
+      "status": "reachable",
+      "checkedAt": "2026-12-13",
+      "sourceUrl": "https://github.com/nolly-studio/cult-ui",
+      "method": "primary_source_review"
+    }
+  },
+  {
+    "name": "QODesign Free",
+    "url": "https://github.com/teodoravadani/qodesign-free",
+    "description": "Шесть открытых шаблонов панелей и отдельных компонентов в двух версиях: самостоятельный HTML и React/TypeScript. Платные шаблоны qodesign.dev в этот набор не входят.",
+    "category": "design",
+    "subcategory": "Шаблоны интерфейса",
+    "tags": [
+      "React",
+      "Vanilla JS",
+      "Tailwind",
+      "панели"
+    ],
+    "source": "https://github.com/teodoravadani/qodesign-free/blob/9d526b604b6dfa61f4260d000b7f8c23203b8d00/LICENSE",
+    "license": "MIT",
+    "checkedAt": "2026-12-13",
+    "pricing": "Бесплатные исходники",
+    "githubRepo": "teodoravadani/qodesign-free",
+    "sourceUrl": "https://github.com/teodoravadani/qodesign-free/blob/9d526b604b6dfa61f4260d000b7f8c23203b8d00/README.md",
+    "officialUrl": "https://teodoravadani.github.io/qodesign-free/",
+    "linkCheck": {
+      "status": "reachable",
+      "checkedAt": "2026-12-13",
+      "sourceUrl": "https://github.com/teodoravadani/qodesign-free",
+      "method": "primary_source_review"
+    }
+  },
+  {
+    "name": "Kesai",
+    "url": "https://github.com/saisharan221/kesai",
+    "description": "Поиск и сравнение публичных UI-библиотек по стеку и компонентам. MIT относится к коду Kesai, а не к индексируемым карточкам, скриншотам или стороннему коду.",
+    "category": "design",
+    "subcategory": "Каталоги UI-библиотек",
+    "tags": [
+      "каталог",
+      "UI-компоненты",
+      "поиск"
+    ],
+    "source": "https://github.com/saisharan221/kesai/blob/67d24e2bc1ff1fd191e88b96fa50d940c478c72a/LICENSE",
+    "license": "MIT",
+    "checkedAt": "2026-12-13",
+    "pricing": "Бесплатные исходники",
+    "githubRepo": "saisharan221/kesai",
+    "sourceUrl": "https://kesai.dev/about/methodology",
+    "officialUrl": "https://kesai.dev/libraries",
+    "linkCheck": {
+      "status": "reachable",
+      "checkedAt": "2026-12-13",
+      "sourceUrl": "https://github.com/saisharan221/kesai",
+      "method": "primary_source_review"
+    }
+  },
+  {
+    "name": "Fancy Components",
+    "url": "https://github.com/danielpetho/fancy",
+    "description": "Открытые React-компоненты для движения текста, подсветки, переходов и декоративных эффектов. Удобная бесплатная замена эффектам для промостраниц.",
+    "category": "design",
+    "subcategory": "Микроанимации",
+    "tags": [
+      "React",
+      "Motion",
+      "Tailwind",
+      "микроанимации"
+    ],
+    "source": "https://github.com/danielpetho/fancy/blob/adde0decb77b0e7e12886f9bbdab9eee1660fae5/LICENSE",
+    "license": "MIT",
+    "checkedAt": "2026-12-13",
+    "pricing": "Бесплатные исходники",
+    "githubRepo": "danielpetho/fancy",
+    "sourceUrl": "https://www.fancycomponents.dev/docs/introduction",
+    "officialUrl": "https://www.fancycomponents.dev/",
+    "linkCheck": {
+      "status": "reachable",
+      "checkedAt": "2026-12-13",
+      "sourceUrl": "https://github.com/danielpetho/fancy",
+      "method": "primary_source_review"
+    }
+  },
+  {
+    "name": "Kokonut UI (Open Source)",
+    "url": "https://github.com/kokonut-labs/kokonutui",
+    "description": "Кнопки, карточки и навигация для React из бесплатного реестра. Подходит как замена платным анимированным компонентам; наборы Kokonut Pro не включены.",
+    "category": "design",
+    "subcategory": "Библиотеки компонентов",
+    "tags": [
+      "React",
+      "Tailwind",
+      "Motion",
+      "shadcn"
+    ],
+    "source": "https://github.com/kokonut-labs/kokonutui/blob/fb9e38d87882a357631f376ca0c92e5f8f61764d/LICENSE",
+    "license": "MIT",
+    "checkedAt": "2026-12-13",
+    "pricing": "Бесплатные исходники",
+    "githubRepo": "kokonut-labs/kokonutui",
+    "sourceUrl": "https://kokonutui.com/docs",
+    "officialUrl": "https://kokonutui.com/",
+    "linkCheck": {
+      "status": "reachable",
+      "checkedAt": "2026-12-13",
+      "sourceUrl": "https://github.com/kokonut-labs/kokonutui",
+      "method": "primary_source_review"
+    }
+  },
+  {
+    "name": "ReUI (Open Source)",
+    "url": "https://github.com/keenthemes/reui",
+    "description": "Прикладные таблицы, диалоги и компоненты для панелей управления. В каталог входит MIT-репозиторий ReUI, без платных шаблонов и материалов.",
+    "category": "design",
+    "subcategory": "Библиотеки компонентов",
+    "tags": [
+      "React",
+      "Tailwind",
+      "таблицы",
+      "диалоги",
+      "shadcn"
+    ],
+    "source": "https://github.com/keenthemes/reui/blob/34c839ca20c576c99b1eb16739509431f1e5e1aa/LICENSE.md",
+    "license": "MIT",
+    "checkedAt": "2026-12-13",
+    "pricing": "Бесплатные исходники",
+    "githubRepo": "keenthemes/reui",
+    "sourceUrl": "https://reui.io/docs",
+    "officialUrl": "https://reui.io/components",
+    "linkCheck": {
+      "status": "reachable",
+      "checkedAt": "2026-12-13",
+      "sourceUrl": "https://github.com/keenthemes/reui",
+      "method": "primary_source_review"
+    }
+  },
+  {
+    "name": "coss ui",
+    "url": "https://github.com/cosscom/ui",
+    "description": "React-компоненты на Base UI: формы, меню, диалоги и готовые композиции. Продолжение Origin UI; не добавлять второй карточкой под старым названием.",
+    "category": "design",
+    "subcategory": "Библиотеки компонентов",
+    "tags": [
+      "React",
+      "Tailwind",
+      "Base UI",
+      "доступность",
+      "диалоги"
+    ],
+    "source": "https://github.com/cosscom/ui/blob/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/LICENSE",
+    "license": "MIT",
+    "checkedAt": "2026-12-13",
+    "pricing": "Бесплатные исходники",
+    "githubRepo": "cosscom/ui",
+    "sourceUrl": "https://coss.com/ui/docs",
+    "officialUrl": "https://coss.com/ui/particles",
+    "linkCheck": {
+      "status": "reachable",
+      "checkedAt": "2026-12-13",
+      "sourceUrl": "https://github.com/cosscom/ui",
+      "method": "primary_source_review"
+    }
   }
 ]

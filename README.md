@@ -30,3 +30,7 @@ python3 scripts/catalog.py validate
 Для отдельного офлайн-теста интерфейса: установите Playwright и Chromium, затем запустите `node tests/browser-smoke.cjs`. Для системного браузера можно указать `CHROMIUM_PATH`.
 
 Для автоматизации используйте [GitHub REST API](https://docs.github.com/en/rest/repos/repos#get-a-repository), [правила ограничения GitHub](https://docs.github.com/en/rest/using-the-rest-api/rate-limits-for-the-rest-api) и [Open Graph](https://ogp.me/). Новые запуски не портят прежние данные и не меняют GitHub сами.
+
+Для проверки сенсорного переключения «Сетка» ↔ «Список» на 393 CSS px:
+`node tests/browser-mobile-list.cjs`. Для Playwright WebKit: `BROWSER_ENGINE=webkit node tests/browser-mobile-list.cjs`.
+Можно задать `BROWSER_PATH` для установленного движка. Тест сравнивает размеры отрисованных карточек, положение кнопки и состояние после перезагрузки.
