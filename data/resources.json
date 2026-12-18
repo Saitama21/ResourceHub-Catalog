@@ -14593,16 +14593,26 @@
     "catalogSource": "https://github.com/0pandadev/awesome-windows"
   },
   {
-    "name": "SyncThing",
+    "name": "Syncthing",
     "url": "https://syncthing.net/",
-    "description": "Ресурс раздела «Системные утилиты» из открытой подборки 0pandadev/awesome-windows.",
+    "description": "Двусторонняя синхронизация файлов между устройствами, не хостинг и не резервная копия сама по себе. Для Android есть пакет Termux; не полагаться на прекращённый официальный Android-клиент.",
     "category": "tools",
     "tags": [
-      "Системные утилиты",
-      "Подборка"
+      "self-hosting",
+      "Android"
     ],
-    "subcategory": "Системные утилиты",
-    "catalogSource": "https://github.com/0pandadev/awesome-windows"
+    "subcategory": "Self-Hosting / Android Server",
+    "catalogSource": "https://github.com/0pandadev/awesome-windows",
+    "source": "https://github.com/syncthing/syncthing",
+    "license": "MPL-2.0",
+    "checkedAt": "2026-12-18",
+    "linkCheck": {
+      "status": "reachable",
+      "checkedAt": "2026-12-18",
+      "sourceUrl": "https://github.com/syncthing/syncthing",
+      "method": "primary_source_review"
+    },
+    "officialUrl": "https://docs.syncthing.net/"
   },
   {
     "name": "TaskSlinger",
@@ -21744,5 +21754,308 @@
       "checkedAt": "2026-11-29",
       "method": "official_page_review"
     }
+  },
+  {
+    "name": "Termux",
+    "url": "https://github.com/termux/termux-app",
+    "description": "Терминал и менеджер пакетов Android. Даёт среду для статического сервера, Git и SSH без root; не заменяет полноценную Linux VM. Плагины ставить из того же канала подписи.",
+    "category": "tools",
+    "subcategory": "Self-Hosting / Android Server",
+    "tags": [
+      "self-hosting",
+      "Android"
+    ],
+    "source": "https://github.com/termux/termux-app",
+    "license": "GPL-3.0-only",
+    "checkedAt": "2026-12-18",
+    "linkCheck": {
+      "status": "reachable",
+      "checkedAt": "2026-12-18",
+      "sourceUrl": "https://github.com/termux/termux-app",
+      "method": "primary_source_review"
+    },
+    "officialUrl": "https://github.com/termux/termux-app#installation"
+  },
+  {
+    "name": "Termux:Boot",
+    "url": "https://github.com/termux/termux-boot",
+    "description": "Запускает сценарии Termux после загрузки телефона. После установки открыть приложение один раз. Первый разблокированный запуск, режимы батареи и автозапуск производителя проверить на устройстве.",
+    "category": "tools",
+    "subcategory": "Self-Hosting / Android Server",
+    "tags": [
+      "self-hosting",
+      "Android"
+    ],
+    "source": "https://github.com/termux/termux-boot",
+    "license": "GPL-3.0",
+    "checkedAt": "2026-12-18",
+    "linkCheck": {
+      "status": "reachable",
+      "checkedAt": "2026-12-18",
+      "sourceUrl": "https://github.com/termux/termux-boot",
+      "method": "primary_source_review"
+    },
+    "officialUrl": "https://github.com/termux/termux-boot#readme"
+  },
+  {
+    "name": "Termux:API",
+    "url": "https://github.com/termux/termux-api",
+    "description": "Доступ сценариев к разрешённым Android API: например, сведения о батарее. Для команд нужен и пакет termux-api, и плагин совместимой подписи. Для веб-сервера не обязателен.",
+    "category": "tools",
+    "subcategory": "Self-Hosting / Android Server",
+    "tags": [
+      "self-hosting",
+      "Android"
+    ],
+    "source": "https://github.com/termux/termux-api",
+    "license": "GPL-3.0",
+    "checkedAt": "2026-12-18",
+    "linkCheck": {
+      "status": "reachable",
+      "checkedAt": "2026-12-18",
+      "sourceUrl": "https://github.com/termux/termux-api",
+      "method": "primary_source_review"
+    },
+    "officialUrl": "https://github.com/termux/termux-api#readme"
+  },
+  {
+    "name": "Tailscale",
+    "url": "https://github.com/tailscale/tailscale",
+    "description": "Приватная сеть между Android, iPhone, Mac и Windows без входящего проброса портов; за сложным NAT возможен relay. Personal бесплатен для личного использования до 6 пользователей. Управление сетью зависит от сервиса; VPN сам по себе не даёт HTTPS сайту.",
+    "category": "tools",
+    "subcategory": "Self-Hosting / Android Server",
+    "tags": [
+      "self-hosting",
+      "Android",
+      "удалённый доступ"
+    ],
+    "source": "https://github.com/tailscale/tailscale",
+    "license": "BSD-3-Clause (открытый код)",
+    "checkedAt": "2026-12-18",
+    "linkCheck": {
+      "status": "reachable",
+      "checkedAt": "2026-12-18",
+      "sourceUrl": "https://github.com/tailscale/tailscale",
+      "method": "primary_source_review"
+    },
+    "officialUrl": "https://tailscale.com/docs/install/android"
+  },
+  {
+    "name": "Caddy",
+    "url": "https://github.com/caddyserver/caddy",
+    "description": "Статический сервер и обратный прокси. Есть пакет Termux; высокий порт не требует root. HTTPS требует подходящего имени и доверенного сертификата; автоматический TLS не отменяет CGNAT.",
+    "category": "tools",
+    "subcategory": "Self-Hosting / Android Server",
+    "tags": [
+      "self-hosting",
+      "Android",
+      "сервер",
+      "PWA"
+    ],
+    "source": "https://github.com/caddyserver/caddy",
+    "license": "Apache-2.0",
+    "checkedAt": "2026-12-18",
+    "linkCheck": {
+      "status": "reachable",
+      "checkedAt": "2026-12-18",
+      "sourceUrl": "https://github.com/caddyserver/caddy",
+      "method": "primary_source_review"
+    },
+    "officialUrl": "https://caddyserver.com/docs/"
+  },
+  {
+    "name": "NGINX Open Source",
+    "url": "https://github.com/nginx/nginx",
+    "description": "Статика и обратное проксирование на Android через пакет Termux. Управление HTTPS вручную или снаружи через туннель. NGINX Plus не нужен; его коммерческие возможности не относятся к открытому коду.",
+    "category": "tools",
+    "subcategory": "Self-Hosting / Android Server",
+    "tags": [
+      "self-hosting",
+      "Android",
+      "сервер",
+      "PWA"
+    ],
+    "source": "https://github.com/nginx/nginx",
+    "license": "BSD-2-Clause",
+    "checkedAt": "2026-12-18",
+    "linkCheck": {
+      "status": "reachable",
+      "checkedAt": "2026-12-18",
+      "sourceUrl": "https://github.com/nginx/nginx",
+      "method": "primary_source_review"
+    },
+    "officialUrl": "https://nginx.org/en/docs/"
+  },
+  {
+    "name": "Node.js",
+    "url": "https://github.com/nodejs/node",
+    "description": "Среда JavaScript для API и сборки, nodejs-lts доступен в Termux. Для раздачи готовой статики необязателен; нативные модули Linux надо проверять отдельно для Android.",
+    "category": "tools",
+    "subcategory": "Self-Hosting / Android Server",
+    "tags": [
+      "self-hosting",
+      "Android",
+      "сервер",
+      "PWA"
+    ],
+    "source": "https://github.com/nodejs/node",
+    "license": "MIT; отдельно лицензии зависимостей",
+    "checkedAt": "2026-12-18",
+    "linkCheck": {
+      "status": "reachable",
+      "checkedAt": "2026-12-18",
+      "sourceUrl": "https://github.com/nodejs/node",
+      "method": "primary_source_review"
+    },
+    "officialUrl": "https://nodejs.org/docs/latest/api/"
+  },
+  {
+    "name": "Cloudflare Tunnel (cloudflared)",
+    "url": "https://github.com/cloudflare/cloudflared",
+    "description": "Исходящий туннель с HTTPS на стороне Cloudflare; не требует публичного IP телефона. Для стабильного публичного имени нужен домен в Cloudflare, для личного доступа — политика Access. Quick Tunnel только для временной проверки.",
+    "category": "tools",
+    "subcategory": "Self-Hosting / Android Server",
+    "tags": [
+      "self-hosting",
+      "Android",
+      "удалённый доступ"
+    ],
+    "source": "https://github.com/cloudflare/cloudflared",
+    "license": "Apache-2.0 (клиент)",
+    "checkedAt": "2026-12-18",
+    "linkCheck": {
+      "status": "reachable",
+      "checkedAt": "2026-12-18",
+      "sourceUrl": "https://github.com/cloudflare/cloudflared",
+      "method": "primary_source_review"
+    },
+    "officialUrl": "https://developers.cloudflare.com/tunnel/"
+  },
+  {
+    "name": "proot-distro",
+    "url": "https://github.com/termux/proot-distro",
+    "description": "Linux userland внутри Termux без root. Не полноценная VM и не граница изоляции; ограничены возможности ядра и есть накладные расходы. Применять только если нативных пакетов Termux недостаточно.",
+    "category": "tools",
+    "subcategory": "Self-Hosting / Android Server",
+    "tags": [
+      "self-hosting",
+      "Android"
+    ],
+    "source": "https://github.com/termux/proot-distro",
+    "license": "GPL-3.0-only",
+    "checkedAt": "2026-12-18",
+    "linkCheck": {
+      "status": "reachable",
+      "checkedAt": "2026-12-18",
+      "sourceUrl": "https://github.com/termux/proot-distro",
+      "method": "primary_source_review"
+    },
+    "officialUrl": "https://github.com/termux/proot-distro#readme"
+  },
+  {
+    "name": "Uptime Kuma",
+    "url": "https://github.com/louislam/uptime-kuma",
+    "description": "Самостоятельный монитор HTTP, TCP и других сервисов. Для обнаружения падения телефона размещать монитор на другом узле. Поддержку запуска на Android не подтверждали.",
+    "category": "tools",
+    "subcategory": "Self-Hosting / Android Server",
+    "tags": [
+      "self-hosting",
+      "мониторинг"
+    ],
+    "source": "https://github.com/louislam/uptime-kuma",
+    "license": "MIT",
+    "checkedAt": "2026-12-18",
+    "linkCheck": {
+      "status": "reachable",
+      "checkedAt": "2026-12-18",
+      "sourceUrl": "https://github.com/louislam/uptime-kuma",
+      "method": "primary_source_review"
+    },
+    "officialUrl": "https://github.com/louislam/uptime-kuma/wiki"
+  },
+  {
+    "name": "termux-services",
+    "url": "https://github.com/termux/termux-services",
+    "description": "Управление локальными службами Termux через runit: запуск, перезапуск и журналы. Дополняет Termux:Boot, но не защищает от остановки приложения самой Android.",
+    "category": "tools",
+    "subcategory": "Self-Hosting / Android Server",
+    "tags": [
+      "self-hosting",
+      "Android"
+    ],
+    "source": "https://github.com/termux/termux-services",
+    "license": "GPL-3.0",
+    "checkedAt": "2026-12-18",
+    "linkCheck": {
+      "status": "reachable",
+      "checkedAt": "2026-12-18",
+      "sourceUrl": "https://github.com/termux/termux-services",
+      "method": "primary_source_review"
+    },
+    "officialUrl": "https://github.com/termux/termux-services#readme"
+  },
+  {
+    "name": "rclone",
+    "url": "https://github.com/rclone/rclone",
+    "description": "Копирование и проверка резервных копий в локальное или удалённое хранилище. Есть пакет Termux. Облачное место и трафик зависят от провайдера; начать с копирования, а не удаляющей синхронизации.",
+    "category": "tools",
+    "subcategory": "Self-Hosting / Android Server",
+    "tags": [
+      "self-hosting",
+      "Android"
+    ],
+    "source": "https://github.com/rclone/rclone",
+    "license": "MIT",
+    "checkedAt": "2026-12-18",
+    "linkCheck": {
+      "status": "reachable",
+      "checkedAt": "2026-12-18",
+      "sourceUrl": "https://github.com/rclone/rclone",
+      "method": "primary_source_review"
+    },
+    "officialUrl": "https://rclone.org/docs/"
+  },
+  {
+    "name": "OpenSSH Portable",
+    "url": "https://github.com/openssh/openssh-portable",
+    "description": "SSH и SFTP для администрирования и доставки сборок по приватной сети. Есть пакет Termux; высокий порт без root. Доступ по ключу, без публикации SSH в интернет.",
+    "category": "tools",
+    "subcategory": "Self-Hosting / Android Server",
+    "tags": [
+      "self-hosting",
+      "Android",
+      "удалённый доступ"
+    ],
+    "source": "https://github.com/openssh/openssh-portable",
+    "license": "BSD и совместимые лицензии компонентов",
+    "checkedAt": "2026-12-18",
+    "linkCheck": {
+      "status": "reachable",
+      "checkedAt": "2026-12-18",
+      "sourceUrl": "https://github.com/openssh/openssh-portable",
+      "method": "primary_source_review"
+    },
+    "officialUrl": "https://www.openssh.org/manual.html"
+  },
+  {
+    "name": "Healthchecks",
+    "url": "https://github.com/healthchecks/healthchecks",
+    "description": "Проверка heartbeat задач: уведомляет, если развёртывание или резервное копирование не отчитались. Бесплатный исходный код для отдельного хоста; условия облачного тарифа отдельные.",
+    "category": "tools",
+    "subcategory": "Self-Hosting / Android Server",
+    "tags": [
+      "self-hosting",
+      "мониторинг"
+    ],
+    "source": "https://github.com/healthchecks/healthchecks",
+    "license": "BSD-3-Clause",
+    "checkedAt": "2026-12-18",
+    "linkCheck": {
+      "status": "reachable",
+      "checkedAt": "2026-12-18",
+      "sourceUrl": "https://github.com/healthchecks/healthchecks",
+      "method": "primary_source_review"
+    },
+    "officialUrl": "https://healthchecks.io/docs/"
   }
 ]
